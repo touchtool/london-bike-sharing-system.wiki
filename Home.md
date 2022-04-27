@@ -1,1 +1,2 @@
-Welcome to the london-bike-sharing-system wiki!
+Welcome to the london-bike-sharing-system wiki!    
+[UML Diagram](https://github.com/touchtool/london-bike-sharing-system/wiki/UML-Diagram)
