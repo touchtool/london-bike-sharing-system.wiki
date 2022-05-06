@@ -1,5 +1,3 @@
-# Web service
-												
 This is an application for searching or updating the london-bike-sharing system information via using an API to access data.
 
 # Endpoint Structure
