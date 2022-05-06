@@ -151,3 +151,110 @@ Success return
     	"station_name": "Malet Street, Bloomsbury"
 }
 ```
+
+### Get the list of journey
+- Return all available journeys in the database.
+
+### GET /api/journey/get-query HTTP/1.1
+
+```json
+"data": {   
+        [     
+         {      
+          "journey_id": 1,       
+    	  "journey_duration": 600,   
+    	  "end_date": 16,   
+    	  "end_month": 9,   
+    	  "end_year": 17,  
+          "end_hour": 14,   
+          "end_minute": 36,   	 
+          "end_station_id": 1,   
+          "start_date": 16,   
+          "start_month": 9,   
+          "start_year": 17,   
+          "start_hour": 14,   
+          "start_minute": 26,
+          "start_station_id": 36
+         }, {...}, {...}
+       ]
+}
+```
+
+### Get a station that matches a journey id
+- Return an information of that journey id.
+### GET /api/journey/get-query-by-id/1 HTTP/1.1
+```json
+{      
+          "journey_id": 1,       
+    	  "journey_duration": 600,   
+    	  "end_date": 16,   
+    	  "end_month": 9,   
+    	  "end_year": 17,  
+          "end_hour": 14,   
+          "end_minute": 36,   	 
+          "end_station_id": 1,   
+          "start_date": 16,   
+          "start_month": 9,   
+          "start_year": 17,   
+          "start_hour": 14,   
+          "start_minute": 26,
+          "start_station_id": 36
+}
+```
+### Update the station that matches a journey id
+
+- Require parameters:
+
+|name|type|description|
+|---|---|---|
+|id|int|The user’s id.|
+|token|string|The staff authentication token.|
+
+
+- Optional data     
+
+|name|type|description|
+|---|---|---|
+|journey_duration|int|The borrow duration of the user.|
+|end_date|int|User returns bicycle to station date.|
+|end_month|int|User returns bicycle to station month.|
+|end_year|int|User returns bicycle to station year.|
+|end_hour|int|User returns bicycle to station hour.|
+|end_minute|int|User returns bicycle to station minute.|
+|end_station_id|int|User returns bicycle to which station.|
+|start_date|int|Date that the user borrowing bicycle at station.|
+|start_month|int|Month the user borrows a bicycle at the station.|
+|start_year|int|Year the user borrows a bicycle at the station.|
+|start_minute|int|Minute the user borrows a bicycle at the station.|
+|start_hour|int|Hour the user borrows a bicycle at the station.|
+|start_station_id|int|The station that user is borrowing.|
+
+
+PATCH /api/station/update-query-by-id/1 HTTP/1.1
+```json
+{
+	"journey_duration": 1020,
+	"start minute": 40
+}
+```
+
+Success return 
+```json
+{      
+          "journey_id": 1,       
+    	  "journey_duration": 1020,   
+    	  "end_date": 16,   
+    	  "end_month": 9,   
+    	  "end_year": 17,  
+          "end_hour": 14,   
+          "end_minute": 36,   	 
+          "end_station_id": 1,   
+          "start_date": 16,   
+          "start_month": 9,   
+          "start_year": 17,   
+          "start_hour": 14,   
+          "start_minute": 40,
+          "start_station_id": 36
+}
+```
+
