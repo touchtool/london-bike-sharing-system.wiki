@@ -256,9 +256,9 @@ Success return
 ```
 
 ### POST create a new user account
-- create a token for authentication
+- create a account for login
 
-### POST /api/user
+### POST /api/user/register
 
 |name|type|description|
 |---|---|---|
@@ -271,3 +271,18 @@ Success return
 }
 ```
 
+### POST login user account
+- create a token for authorization.
+
+### POST /api/user/login
+
+|name|type|description|
+|---|---|---|
+|username|string|The username of the user account|
+|password|string|The password of the user|
+
+```json
+{
+"message": "success to create a token for authorization."
+}
+```
