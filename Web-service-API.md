@@ -29,13 +29,12 @@ This is an application for searching or updating the london-bike-sharing system 
 |PUT /api/journey/update-query-by-id/{id}|Update information of that id.|
 
 # Request Header
-													
+											
 |Parameter|Description|
 |---|---|
 |Accept|application/json|
 |Content-type|application/json|
 |Authorization|tokens|
-
 
 # Information Data
 													
@@ -73,13 +72,13 @@ This is an application for searching or updating the london-bike-sharing system 
 |id|int|The user’s id.|
 |token|string|The staff authentication token.|
 
-# Example Request
+# Example Response
 													
 
 ### Get the list of station 
 - Return all available stations in the database.
 
-### GET /api/station/get-query HTTP/1.1
+### GET /api/station/get-query 
 
 ```json
 "data": {   
@@ -104,7 +103,7 @@ This is an application for searching or updating the london-bike-sharing system 
 
 ### Get a station that matches a station id
 - Return an information of that station id.
-### GET /api/station/get-query-by-id/1 HTTP/1.1
+### GET /api/station/get-query-by-id/1 
 ```json
 {
         "station_id": 1,
@@ -155,7 +154,7 @@ Success return
 ### Get the list of journey
 - Return all available journeys in the database.
 
-### GET /api/journey/get-query HTTP/1.1
+### GET /api/journey/get-query 
 
 ```json
 "data": {   
@@ -182,7 +181,7 @@ Success return
 
 ### Get a station that matches a journey id
 - Return an information of that journey id.
-### GET /api/journey/get-query-by-id/1 HTTP/1.1
+### GET /api/journey/get-query-by-id/1 
 ```json
 {      
           "journey_id": 1,       
@@ -230,7 +229,7 @@ Success return
 |start_station_id|int|The station that user is borrowing.|
 
 
-PATCH /api/station/update-query-by-id/1 HTTP/1.1
+PATCH /api/station/update-query-by-id/1 
 ```json
 {
 	"journey_duration": 1020,
@@ -255,6 +254,22 @@ Success return
           "start_hour": 14,   
           "start_minute": 40,
           "start_station_id": 36
+}
+```
+
+### POST create a new user account
+- create a token for authentication
+
+### POST /api/user
+
+|name|type|description|
+|---|---|---|
+|username|string|The username of the user account|
+|password|string|The password of the user|
+
+```json
+{
+"message": success to register.
 }
 ```
 
