@@ -269,7 +269,7 @@ Success return
 
 ```json
 {
-"message": success to register.
+"message": "success to register."
 }
 ```
 
