@@ -229,7 +229,7 @@ Success return
 |start_station_id|int|The station that user is borrowing.|
 
 
-PATCH /api/station/update-query-by-id/1 
+### PATCH /api/station/update-query-by-id/1 
 ```json
 {
 	"journey_duration": 1020,
