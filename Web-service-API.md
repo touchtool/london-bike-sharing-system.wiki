@@ -132,7 +132,7 @@ This is an application for searching or updating the london-bike-sharing system 
 |longitude|float|the angular distance of a place east or west of the meridian at Greenwich, England, or west of the standard meridian of a celestial object, usually expressed in degrees and minutes.|
 |station_name|string|The name of that station.|
 
-PATCH /api/station/update-query-by-id/1 HTTP/1.1
+### PATCH /api/station/update-query-by-id/1 
 ```json
 {
 	"capacity": 35,
